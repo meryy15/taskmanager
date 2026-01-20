@@ -1,0 +1,36 @@
+2024-09-02T15:37:35.099+01:00  INFO 80012 --- [restartedMain] c.e.taskmanager.TaskmanagerApplication   : Starting TaskmanagerApplication using Java 22.0.2 with PID 80012 (C:\Users\PC\Downloads\TaskManager_backend\taskmanager_vf\taskmanager\target\classes started by PC in C:\Users\PC\Downloads\TaskManager_backend\taskmanager_vf)
+2024-09-02T15:37:35.113+01:00 DEBUG 80012 --- [restartedMain] c.e.taskmanager.TaskmanagerApplication   : Running with Spring Boot v3.3.2, Spring v6.1.11
+2024-09-02T15:37:35.115+01:00  INFO 80012 --- [restartedMain] c.e.taskmanager.TaskmanagerApplication   : No active profile set, falling back to 1 default profile: "default"
+2024-09-02T15:37:35.261+01:00  INFO 80012 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-09-02T15:37:35.262+01:00  INFO 80012 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-09-02T15:37:37.742+01:00  INFO 80012 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-02T15:37:37.939+01:00  INFO 80012 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 172 ms. Found 7 JPA repository interfaces.
+2024-09-02T15:37:39.682+01:00  INFO 80012 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2024-09-02T15:37:39.706+01:00  INFO 80012 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-09-02T15:37:39.706+01:00  INFO 80012 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.26]
+2024-09-02T15:37:39.848+01:00  INFO 80012 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-09-02T15:37:39.848+01:00  INFO 80012 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4585 ms
+2024-09-02T15:37:40.392+01:00  INFO 80012 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-02T15:37:40.605+01:00  INFO 80012 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2024-09-02T15:37:40.778+01:00  INFO 80012 --- [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-09-02T15:37:41.568+01:00  INFO 80012 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-02T15:37:41.647+01:00  INFO 80012 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-09-02T15:37:42.556+01:00  INFO 80012 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@8c6fea6
+2024-09-02T15:37:42.556+01:00  INFO 80012 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-09-02T15:37:42.669+01:00  WARN 80012 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2024-09-02T15:37:42.669+01:00  WARN 80012 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2024-09-02T15:37:45.098+01:00  INFO 80012 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-09-02T15:37:45.334+01:00  INFO 80012 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-02T15:37:46.989+01:00  INFO 80012 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2024-09-02T15:37:47.257+01:00  WARN 80012 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-02T15:37:48.879+01:00  INFO 80012 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-09-02T15:37:49.003+01:00  INFO 80012 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2024-09-02T15:37:49.018+01:00  INFO 80012 --- [restartedMain] c.e.taskmanager.TaskmanagerApplication   : Started TaskmanagerApplication in 15.212 seconds (process running for 16.388)
+2024-09-02T15:38:00.037+01:00  INFO 80012 --- [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-09-02T15:38:00.045+01:00  INFO 80012 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-09-02T15:38:00.047+01:00  INFO 80012 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2024-09-02T15:38:00.465+01:00  WARN 80012 --- [http-nio-8081-exec-2] .c.j.MappingJackson2HttpMessageConverter : Failed to evaluate Jackson deserialization for type [[simple type, class com.example.taskmanager.model.entity.Project]]: com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Cannot handle managed/back reference 'defaultReference': no back reference property found from type `java.util.Set<com.example.taskmanager.security.bean.User>`
+2024-09-02T15:38:00.481+01:00  WARN 80012 --- [http-nio-8081-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'application/json;charset=UTF-8' is not supported]
+2024-09-02T15:58:19.422+01:00  INFO 80012 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-02T15:58:19.923+01:00  INFO 80012 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-09-02T15:58:20.431+01:00  INFO 80012 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
